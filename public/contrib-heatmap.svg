@@ -325,7 +325,7 @@
 <rect x="609" y="109" width="11" height="11" rx="2" ry="2" fill="#161b22" class="hm-cell" style="animation-delay: 1.465s; transform-origin: 614.5px 114.5px"/>
 <rect x="623" y="25" width="11" height="11" rx="2" ry="2" fill="#006d32" class="hm-cell" style="animation-delay: 1.470s; transform-origin: 628.5px 30.5px"/>
 <rect x="623" y="39" width="11" height="11" rx="2" ry="2" fill="#39d353" class="hm-cell" style="animation-delay: 1.475s; transform-origin: 628.5px 44.5px"/>
-<rect x="623" y="53" width="11" height="11" rx="2" ry="2" fill="#0e4429" class="hm-cell" style="animation-delay: 1.480s; transform-origin: 628.5px 58.5px"/>
+<rect x="623" y="53" width="11" height="11" rx="2" ry="2" fill="#161b22" class="hm-cell" style="animation-delay: 1.480s; transform-origin: 628.5px 58.5px"/>
 <rect x="623" y="67" width="11" height="11" rx="2" ry="2" fill="#0e4429" class="hm-cell" style="animation-delay: 1.485s; transform-origin: 628.5px 72.5px"/>
 <rect x="623" y="81" width="11" height="11" rx="2" ry="2" fill="#161b22" class="hm-cell" style="animation-delay: 1.490s; transform-origin: 628.5px 86.5px"/>
 <rect x="623" y="95" width="11" height="11" rx="2" ry="2" fill="#161b22" class="hm-cell" style="animation-delay: 1.495s; transform-origin: 628.5px 100.5px"/>
@@ -407,6 +407,6 @@
 <rect x="696" y="138" width="11" height="11" rx="2" fill="#26a641"/>
 <rect x="709" y="138" width="11" height="11" rx="2" fill="#39d353"/>
 <text x="724" y="147" class="hm-text" font-size="9">More</text>
-<text x="35" y="147" class="hm-text" font-size="10">351 contributions in the last year</text>
+<text x="35" y="147" class="hm-text" font-size="10">350 contributions in the last year</text>
 <text x="35" y="160" class="hm-text" font-size="9">Current streak: 0 days  ·  Longest streak: 8 days</text>
 </svg>
